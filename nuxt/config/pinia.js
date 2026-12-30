@@ -5,7 +5,7 @@
 // https://pinia.vuejs.org/
 export default (optionsInput) => {
   const {
-    persist,
+    persist = true,
     storesDirs
   } = (optionsInput || {})
 
